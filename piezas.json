@@ -2723,5 +2723,75 @@
   "material": "Bronce reciclado",
   "texto": "Anillo realizado con llaves de bronce recicladas, con juego y movimiento. Una pieza de exposición más que de uso diario.",
   "fecha": "2017-04-07"
+ },
+ {
+  "id": 197,
+  "nombre": "Anillo Llave Enroscada",
+  "tipo": "Anillos",
+  "anio": "2017",
+  "fotos": [
+   "img/anillo-llave-enroscada/1"
+  ],
+  "estudio": true,
+  "material": "Bronce reciclado",
+  "texto": "Siguiendo con la colección de joyas hechas con basura. Una llave resignificada.",
+  "fecha": "2017-04-07"
+ },
+ {
+  "id": 198,
+  "nombre": "Dije Llaves de bronce",
+  "tipo": "Dijes",
+  "anio": "2017",
+  "fotos": [
+   "img/dije-llaves-de-bronce/1"
+  ],
+  "estudio": true,
+  "material": "Bronce reciclado",
+  "texto": "Joyas resignificando objetos cotidianos en desuso.",
+  "fecha": "2017-04-07"
+ },
+ {
+  "id": 199,
+  "nombre": "Dije Paleta de Pintor",
+  "tipo": "Dijes",
+  "anio": "2017",
+  "fotos": [
+   "img/dije-paleta-de-pintor/1",
+   "img/dije-paleta-de-pintor/2"
+  ],
+  "estudio": true,
+  "material": "Plata y esmalte en frío",
+  "texto": "Miniatura de paleta de pintor, con sus pinceles y pinturas de colores.",
+  "fecha": "2017-06-13"
+ },
+ {
+  "id": 200,
+  "nombre": "Anillo Ola con caracol fosilizado",
+  "tipo": "Anillos",
+  "anio": "2017",
+  "fotos": [
+   "img/anillo-ola-con-caracol-fosilizado/1",
+   "img/anillo-ola-con-caracol-fosilizado/2",
+   "img/anillo-ola-con-caracol-fosilizado/3"
+  ],
+  "estudio": true,
+  "material": "Plata y caracol fosilizado",
+  "texto": "Este caracol fosilizado fue encontrado en el mar y así convertido en un anillo, donde el engarce que lo sostiene es una ola rompiendo en la arena.",
+  "fecha": "2017-10-16"
+ },
+ {
+  "id": 201,
+  "nombre": "Anillo amatista en bruto",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/anillo-amatista-en-bruto/1",
+   "img/anillo-amatista-en-bruto/2",
+   "img/anillo-amatista-en-bruto/3"
+  ],
+  "estudio": true,
+  "material": "Plata y amatista",
+  "texto": "Dos puntas de amatista tal como salieron de la tierra, sobre un anillo de plata facetado. Por dentro, una ventana deja ver la piedra.",
+  "fecha": "2018-01-03"
  }
 ]
