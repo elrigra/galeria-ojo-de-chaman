@@ -2531,5 +2531,20 @@
   "material": "Plata 925 y cobre",
   "texto": "Moneda de cobre de 1891, engarzada en un llavero de plata.",
   "fecha": "2016-09-17"
+ },
+ {
+  "id": 184,
+  "nombre": "Collar Talampaya",
+  "tipo": "Cadenas",
+  "anio": "2016",
+  "fotos": [
+   "img/collar-talampaya/1",
+   "img/collar-talampaya/2",
+   "img/collar-talampaya/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Tres medallones ovales de plata con figuras caladas, unidos por una cadena oxidada. Las figuras vienen de los petroglifos de Talampaya.",
+  "fecha": "2016-09-27"
  }
 ]
