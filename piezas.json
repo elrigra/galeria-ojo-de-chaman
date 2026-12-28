@@ -2590,5 +2590,138 @@
   "material": "Plata 925",
   "texto": "Escudo para una bicicleta 100% customizada, The Passenger by RASHE CYCLES.",
   "fecha": "2016-10-08"
+ },
+ {
+  "id": 188,
+  "nombre": "Puntera de Vaina",
+  "tipo": "Objetos",
+  "anio": "2016",
+  "fotos": [
+   "img/puntera-de-vaina/1",
+   "img/puntera-de-vaina/2"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "En este caso arreglamos esta vaina de cuchillo, agregándole una puntera de plata.",
+  "fecha": "2016-10-11"
+ },
+ {
+  "id": 189,
+  "nombre": "Aros Gruya de Origami",
+  "tipo": "Aros",
+  "anio": "2016",
+  "fotos": [
+   "img/aros-gruya-de-origami/1",
+   "img/aros-gruya-de-origami/2",
+   "img/aros-gruya-de-origami/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Llevando técnicas del papel al metal, uniendo mundos.",
+  "fecha": "2016-10-14"
+ },
+ {
+  "id": 190,
+  "nombre": "Anillo Ranita",
+  "tipo": "Anillos",
+  "anio": "2016",
+  "fotos": [
+   "img/anillo-ranita/1",
+   "img/anillo-ranita/2",
+   "img/anillo-ranita/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Sutil como ella sola, una ranita abraza este anillo de plata.",
+  "fecha": "2016-10-21"
+ },
+ {
+  "id": 191,
+  "nombre": "Anillo Ónix",
+  "tipo": "Anillos",
+  "anio": "2016",
+  "fotos": [
+   "img/anillo-onix/1",
+   "img/anillo-onix/2",
+   "img/anillo-onix/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y ónix",
+  "texto": "Este anillo tiene un detalle en su cuerpo: una parte es redonda y la otra, cuadrada. En el interior, una mariposa calada.",
+  "fecha": "2016-11-21"
+ },
+ {
+  "id": 192,
+  "nombre": "Dije de vidrio de Murano y oro",
+  "tipo": "Dijes",
+  "anio": "2016",
+  "fotos": [
+   "img/dije-de-vidrio-de-murano-y-oro/1",
+   "img/dije-de-vidrio-de-murano-y-oro/2",
+   "img/dije-de-vidrio-de-murano-y-oro/3"
+  ],
+  "estudio": true,
+  "material": "Oro y vidrio de Murano",
+  "texto": "En un intento por reparar el engarce original, rompí todo y tuve que construirle un nuevo engarce que lo sostenga todo unido.",
+  "fecha": "2016-11-21"
+ },
+ {
+  "id": 193,
+  "nombre": "Anillo Wankel",
+  "tipo": "Anillos",
+  "anio": "2016",
+  "fotos": [
+   "img/anillo-wankel/1",
+   "img/anillo-wankel/2",
+   "img/anillo-wankel/3"
+  ],
+  "estudio": true,
+  "material": "Plata y oro",
+  "texto": "Forma de anillo bien particular, con otro anillo en su interior, giratorio. Así se convierte en una pieza minimalista pero lúdica.",
+  "fecha": "2016-11-23"
+ },
+ {
+  "id": 194,
+  "nombre": "Anillo Bola Giratoria",
+  "tipo": "Anillos",
+  "anio": "2017",
+  "fotos": [
+   "img/anillo-bola-giratoria/1",
+   "img/anillo-bola-giratoria/2",
+   "img/anillo-bola-giratoria/3"
+  ],
+  "estudio": true,
+  "material": "Plata y bola de rulemán reciclada",
+  "texto": "Porque una gema puede ser cualquier cosa: un anillo para rodar y rodar.",
+  "fecha": "2017-04-07"
+ },
+ {
+  "id": 195,
+  "nombre": "Anillo de Roseta",
+  "tipo": "Anillos",
+  "anio": "2017",
+  "fotos": [
+   "img/anillo-de-roseta/1",
+   "img/anillo-de-roseta/2",
+   "img/anillo-de-roseta/3"
+  ],
+  "estudio": true,
+  "material": "Plata y cubic",
+  "texto": "Ejercicio de práctica hecho en la escuela de la joya.",
+  "fecha": "2017-04-07"
+ },
+ {
+  "id": 196,
+  "nombre": "Anillo Llaves",
+  "tipo": "Anillos",
+  "anio": "2017",
+  "fotos": [
+   "img/anillo-llaves/1",
+   "img/anillo-llaves/2"
+  ],
+  "estudio": true,
+  "material": "Bronce reciclado",
+  "texto": "Anillo realizado con llaves de bronce recicladas, con juego y movimiento. Una pieza de exposición más que de uso diario.",
+  "fecha": "2017-04-07"
  }
 ]
