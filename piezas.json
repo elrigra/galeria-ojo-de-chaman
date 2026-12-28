@@ -2487,5 +2487,49 @@
   "material": "Plata 925 y materiales reciclados",
   "texto": "",
   "fecha": "2019-10-18"
+ },
+ {
+  "id": 181,
+  "nombre": "Anillo Ecléctico Oro",
+  "tipo": "Anillos",
+  "anio": "2016",
+  "fotos": [
+   "img/anillo-eclectico-oro/1",
+   "img/anillo-eclectico-oro/2",
+   "img/anillo-eclectico-oro/3"
+  ],
+  "estudio": true,
+  "material": "Oro",
+  "texto": "Una sumatoria de distintos elementos, diferentes entre sí, buscando la armonía.",
+  "fecha": "2016-08-11"
+ },
+ {
+  "id": 182,
+  "nombre": "Dije Guante de Box",
+  "tipo": "Dijes",
+  "anio": "2016",
+  "fotos": [
+   "img/dije-guante-de-box/1",
+   "img/dije-guante-de-box/2",
+   "img/dije-guante-de-box/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "",
+  "fecha": "2016-08-22"
+ },
+ {
+  "id": 183,
+  "nombre": "Llavero con un cobre",
+  "tipo": "Llavero",
+  "anio": "2016",
+  "fotos": [
+   "img/llavero-con-un-cobre/1",
+   "img/llavero-con-un-cobre/2"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y cobre",
+  "texto": "Moneda de cobre de 1891, engarzada en un llavero de plata.",
+  "fecha": "2016-09-17"
  }
 ]
