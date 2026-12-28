@@ -2546,5 +2546,49 @@
   "material": "Plata 925",
   "texto": "Tres medallones ovales de plata con figuras caladas, unidos por una cadena oxidada. Las figuras vienen de los petroglifos de Talampaya.",
   "fecha": "2016-09-27"
+ },
+ {
+  "id": 185,
+  "nombre": "Aros Talampaya",
+  "tipo": "Aros",
+  "anio": "2016",
+  "fotos": [
+   "img/aros-talampaya/1",
+   "img/aros-talampaya/2",
+   "img/aros-talampaya/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Un par de figuras geométricas en plata pulida, inspiradas en los petroglifos de Talampaya. Hacen juego con el Collar Talampaya.",
+  "fecha": "2016-09-27"
+ },
+ {
+  "id": 186,
+  "nombre": "Señalador de libros",
+  "tipo": "Objetos",
+  "anio": "2016",
+  "fotos": [
+   "img/senalador-de-libros-2016/1",
+   "img/senalador-de-libros-2016/2",
+   "img/senalador-de-libros-2016/3",
+   "img/senalador-de-libros-2016/4"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y ébano",
+  "texto": "Una hoja de plata con líneas grabadas y un mango de ébano facetado, para marcar por dónde vas.",
+  "fecha": "2016-10-08"
+ },
+ {
+  "id": 187,
+  "nombre": "Insignia de Bicicleta",
+  "tipo": "Objetos",
+  "anio": "2016",
+  "fotos": [
+   "img/insignia-de-bicicleta/1"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Escudo para una bicicleta 100% customizada, The Passenger by RASHE CYCLES.",
+  "fecha": "2016-10-08"
  }
 ]
