@@ -2855,5 +2855,105 @@
   "material": "Plata 925 y piedras naturales",
   "texto": "Un trabajo a pedido: cincuenta anillos, cada uno con su piedra natural engarzada en una virola de plata 925. Una misma línea en muchos colores.",
   "fecha": "2017-04-02"
+ },
+ {
+  "id": 206,
+  "nombre": "Llavero DeRose",
+  "tipo": "Llavero",
+  "anio": "2018",
+  "fotos": [
+   "img/llavero-derose/1",
+   "img/llavero-derose/2"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y esmalte en frío",
+  "texto": "Llavero de plata con esmalte en frío. La caja también es parte del trabajo: el mismo emblema en grande, diseñado a medida e impreso en 3D, con el lugar justo para guardarlo.",
+  "fecha": "2018-02-17"
+ },
+ {
+  "id": 207,
+  "nombre": "1/3 Sin fin",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/un-tercio-sin-fin/1",
+   "img/un-tercio-sin-fin/2",
+   "img/un-tercio-sin-fin/3"
+  ],
+  "estudio": true,
+  "material": "Oro blanco y brillantes",
+  "texto": "Un sin fin lleva brillantes en toda la vuelta. Este los lleva en un tercio: una línea de luz al frente y el resto en oro blanco liso.",
+  "fecha": "2018-02-02"
+ },
+ {
+  "id": 208,
+  "nombre": "Anillo FF",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/anillo-ff/1"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Dos iniciales F enfrentadas que encastran a la perfección, como dos piezas de un mismo rompecabezas.",
+  "fecha": "2018-02-08"
+ },
+ {
+  "id": 209,
+  "nombre": "Pulseras de cuero",
+  "tipo": "Pulseras",
+  "anio": "2018",
+  "fotos": [
+   "img/pulseras-de-cuero/1"
+  ],
+  "estudio": true,
+  "material": "Plata 925, bronce y cuero natural",
+  "texto": "El broche original era de bronce. A partir de él hice dos réplicas en plata y las armé con cuero natural.",
+  "fecha": "2018-03-07"
+ },
+ {
+  "id": 210,
+  "nombre": "Alianzas tuerca y tornillo",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/alianzas-tuerca-y-tornillo/1"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Unas alianzas poco convencionales: ella es el tornillo y él la tuerca. ¡Y enroscan entre sí!",
+  "fecha": "2018-04-11"
+ },
+ {
+  "id": 211,
+  "nombre": "Anillo Nikko",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/anillo-nikko/1",
+   "img/anillo-nikko/2",
+   "img/anillo-nikko/3"
+  ],
+  "estudio": true,
+  "material": "Oro, brillantes y zafiros",
+  "texto": "Antes eran un par de gemelos de oro, con brillantes y zafiros. Ahora son un solo anillo, orgánico y natural, sostenido por hilos retorcidos de oro blanco.",
+  "fecha": "2018-04-24"
+ },
+ {
+  "id": 212,
+  "nombre": "Dije Surfer",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/dije-surfer/1",
+   "img/dije-surfer/2",
+   "img/dije-surfer/3",
+   "img/dije-surfer/4",
+   "img/dije-surfer/5"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Un retrato en plata: partí de una foto de Vicky Barbarosa con su tabla para hacerle su propio dije surfer.",
+  "fecha": "2018-03-27"
  }
 ]
