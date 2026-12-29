@@ -180,8 +180,8 @@
  },
  {
   "id": 14,
-  "nombre": "Cadena tejido vikingo",
-  "tipo": "Cadenas",
+  "nombre": "Pulsera tejido vikingo",
+  "tipo": "Pulseras",
   "anio": "2011",
   "fotos": [
    "img/cadena-tejido-vikingo/1",
@@ -190,7 +190,7 @@
   ],
   "estudio": true,
   "material": "Plata 925",
-  "texto": "Una cadena de plata en tejido vikingo: pequeñas piezas entrelazadas una por una. Pesa, brilla y se siente en la mano.",
+  "texto": "Un solo hilo muy fino de plata, tejido con la técnica de los vikingos para darle fuerza y estructura, manteniendo la suavidad y la flexibilidad.",
   "fecha": "2011-06-03"
  },
  {
@@ -267,7 +267,7 @@
  {
   "id": 20,
   "nombre": "Collar orgánico con perla",
-  "tipo": "Dijes",
+  "tipo": "Collares",
   "anio": "2011",
   "fotos": [
    "img/collar-organico-con-perla/1",
@@ -2380,8 +2380,8 @@
  },
  {
   "id": 173,
-  "nombre": "Pulsera tipo Tiffany",
-  "tipo": "Pulseras",
+  "nombre": "Gargantilla réplica de Tiffany",
+  "tipo": "Collares",
   "anio": "2015",
   "fotos": [
    "img/pulsera-tipo-tiffany/1",
@@ -2389,7 +2389,7 @@
   ],
   "estudio": true,
   "material": "Plata 925",
-  "texto": "",
+  "texto": "Hay veces que me piden que haga réplicas, y me gusta el desafío de ver qué tan parecido logro hacerlo.",
   "fecha": "2015-11-20"
  },
  {
@@ -2477,7 +2477,7 @@
  {
   "id": 180,
   "nombre": "Collar Gauchos Reciclados",
-  "tipo": "Cadenas",
+  "tipo": "Collares",
   "anio": "2019",
   "fotos": [
    "img/collar-gauchos-reciclados/1",
@@ -2486,7 +2486,7 @@
   ],
   "estudio": true,
   "material": "Plata 925 y materiales reciclados",
-  "texto": "",
+  "texto": "Pieza realizada para la Bienal Latinoamericana de Joyería. La propuesta estaba vinculada a los puentes entre mundos diferentes, y yo elegí trabajar una técnica tradicional de soguería, vinculándola con una problemática de la actualidad como es el reciclaje de basura. Botellas de PET cortadas en tiras son la materia prima del tejido, y ese tejido forma el alma de la pieza. Lo demás queda librado a la creatividad.",
   "fecha": "2019-10-18"
  },
  {
@@ -2536,7 +2536,7 @@
  {
   "id": 184,
   "nombre": "Collar Talampaya",
-  "tipo": "Cadenas",
+  "tipo": "Collares",
   "anio": "2016",
   "fotos": [
    "img/collar-talampaya/1",
