@@ -254,14 +254,15 @@
   "id": 19,
   "nombre": "Dije numeral",
   "tipo": "Dijes",
-  "anio": "2011",
+  "anio": "2008",
   "fotos": [
    "img/dije-numeral/1",
    "img/dije-numeral/2",
    "img/dije-numeral/3"
   ],
   "estudio": true,
-  "texto": "El numeral (#) hecho dije: líneas de plata que se cruzan formando la grilla."
+  "texto": "El numeral (#) hecho dije: líneas de plata que se cruzan formando la grilla.",
+  "fecha": "2008-11-05"
  },
  {
   "id": 20,
@@ -696,7 +697,7 @@
   "id": 50,
   "nombre": "Anillo bola de Moebius con textura",
   "tipo": "Anillos",
-  "anio": "2012",
+  "anio": "2011",
   "fotos": [
    "img/anillo-bola-de-moebius-con-textura/1",
    "img/anillo-bola-de-moebius-con-textura/2"
@@ -704,7 +705,7 @@
   "estudio": true,
   "material": "Plata 925",
   "texto": "Varias bandas de plata que se entrelazan como una bola de Moebius, algunas lisas y otras con textura martillada.",
-  "fecha": "2012-02-06"
+  "fecha": "2011-12-27"
  },
  {
   "id": 51,
