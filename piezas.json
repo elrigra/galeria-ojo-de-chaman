@@ -2794,5 +2794,66 @@
   "material": "Plata y amatista",
   "texto": "Dos puntas de amatista tal como salieron de la tierra, sobre un anillo de plata facetado. Por dentro, una ventana deja ver la piedra.",
   "fecha": "2018-01-03"
+ },
+ {
+  "id": 202,
+  "nombre": "Traba corbata FF",
+  "tipo": "Objetos",
+  "anio": "2017",
+  "fotos": [
+   "img/traba-corbata-ff/1",
+   "img/traba-corbata-ff/2",
+   "img/traba-corbata-ff/3"
+  ],
+  "estudio": true,
+  "material": "Plata y oro 18 kt",
+  "texto": "Traba de corbata en plata con las iniciales FF aplicadas en oro 18 kt. La cadenita termina en una presilla que se engancha al botón de la camisa, para que no se pierda.",
+  "fecha": "2017-01-09"
+ },
+ {
+  "id": 203,
+  "nombre": "Colgante diente de tiburón",
+  "tipo": "Dijes",
+  "anio": "2017",
+  "fotos": [
+   "img/colgante-diente-de-tiburon/1",
+   "img/colgante-diente-de-tiburon/2",
+   "img/colgante-diente-de-tiburon/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y diente de tiburón",
+  "texto": "Un diente de tiburón engarzado en plata 925. La plata lo abraza por los bordes y deja a la vista el diente tal como es.",
+  "fecha": "2017-01-26"
+ },
+ {
+  "id": 204,
+  "nombre": "Conejo calavera",
+  "tipo": "Dijes",
+  "anio": "2017",
+  "fotos": [
+   "img/conejo-calavera/1",
+   "img/conejo-calavera/2",
+   "img/conejo-calavera/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Mitad conejo, mitad calavera. Fue mi primer proyecto modelado e impreso en 3D: salió de la impresora en resina de fundición y de ahí pasó a la plata 925.",
+  "fecha": "2017-03-07"
+ },
+ {
+  "id": 205,
+  "nombre": "50 anillos",
+  "tipo": "Anillos",
+  "anio": "2017",
+  "fotos": [
+   "img/50-anillos/1",
+   "img/50-anillos/2",
+   "img/50-anillos/3",
+   "img/50-anillos/4"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y piedras naturales",
+  "texto": "Un trabajo a pedido: cincuenta anillos, cada uno con su piedra natural engarzada en una virola de plata 925. Una misma línea en muchos colores.",
+  "fecha": "2017-04-02"
  }
 ]
