@@ -3188,5 +3188,125 @@
   "material": "Oro y plata",
   "texto": "Alianzas de oro modificadas para representar a los monjes franciscanos. Les agregué la cruz de Asís y un fino hilo de plata con tres nudos, como el cinto que usan los monjes.",
   "fecha": "2018-10-11"
+ },
+ {
+  "id": 229,
+  "nombre": "Dije corazón con llama",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/dije-corazon-con-llama/1",
+   "img/dije-corazon-con-llama/2"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y cubics",
+  "texto": "Un corazón rodeado de cubics azules y, en el centro, otro corazón de cubic que cuelga libre y se mueve con quien lo lleva. El pasacadena en forma de llama le da el toque final.",
+  "fecha": "2018-11-04"
+ },
+ {
+  "id": 230,
+  "nombre": "Anillos con bola",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/anillos-con-bola/1",
+   "img/anillos-con-bola/2",
+   "img/anillos-con-bola/3",
+   "img/anillos-con-bola/4",
+   "img/anillos-con-bola/5"
+  ],
+  "estudio": true,
+  "material": "Plata",
+  "texto": "Anillos con una bola que se mueve libre en su interior. Nacieron como un ejercicio: impresiones 3D tratadas de distintas maneras para ver cuál daba mejor resultado. Todas salieron con fallas de fundición y, en vez de descartarlas, elegí resaltar esas texturas y porosidades hasta volverlas la identidad de la serie.",
+  "fecha": "2018-10-09"
+ },
+ {
+  "id": 231,
+  "nombre": "Anillo punta de amatista",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/anillo-punta-de-amatista/1",
+   "img/anillo-punta-de-amatista/2",
+   "img/anillo-punta-de-amatista/3",
+   "img/anillo-punta-de-amatista/4",
+   "img/anillo-punta-de-amatista/5"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y amatista en bruto",
+  "texto": "Una punta de amatista en bruto, tal como la dio la tierra. El cuerpo del anillo acompaña sus facetas y tiene un calado por dentro, para que la energía del cristal llegue directo al dedo.",
+  "fecha": "2019-01-09"
+ },
+ {
+  "id": 232,
+  "nombre": "Monedas de Inglaterra",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/monedas-de-inglaterra/1"
+  ],
+  "estudio": true,
+  "material": "Plata y monedas",
+  "texto": "Monedas inglesas enmarcadas en plata para volverse recuerdo. Ninguna es redonda, y el marco lo respeta: la de una libra tiene 12 caras y la de 20 peniques, 7.",
+  "fecha": "2018-11-17"
+ },
+ {
+  "id": 233,
+  "nombre": "Anillo Aguamarina",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/anillo-aguamarina/1",
+   "img/anillo-aguamarina/2",
+   "img/anillo-aguamarina/3",
+   "img/anillo-aguamarina/4",
+   "img/anillo-aguamarina/5"
+  ],
+  "estudio": true,
+  "material": "Plata 925 y aguamarina",
+  "texto": "Una aguamarina pulida, de curvas suaves, y un cuerpo de plata que las acompaña. Por dentro, un calado deja que la energía del cristal llegue directo al dedo.",
+  "fecha": "2018-12-19"
+ },
+ {
+  "id": 234,
+  "nombre": "Cadena Rolo con dijes",
+  "tipo": "Pulseras",
+  "anio": "2018",
+  "fotos": [
+   "img/cadena-rolo-con-dijes/1",
+   "img/cadena-rolo-con-dijes/2",
+   "img/cadena-rolo-con-dijes/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Cadena rolo hecha a mano, eslabón por eslabón, con ocho dijes que le recuerdan a su dueña las pequeñas cosas que nos hacen felices todos los días.",
+  "fecha": "2019-01-18"
+ },
+ {
+  "id": 235,
+  "nombre": "Alianzas montaña y mar",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/alianzas-montana-y-mar/1",
+   "img/alianzas-montana-y-mar/2"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Una lleva grabadas las montañas; la otra, la playa y el mar. Así, los opuestos se complementan.",
+  "fecha": "2018-02-05"
+ },
+ {
+  "id": 236,
+  "nombre": "Alianzas de plata y ébano",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/alianzas-de-plata-y-ebano/1"
+  ],
+  "estudio": true,
+  "material": "Plata y ébano",
+  "texto": "La misma idea en dos medidas: la de él, bien gruesa; la de ella, superfina.",
+  "fecha": "2018-04-18"
  }
 ]
