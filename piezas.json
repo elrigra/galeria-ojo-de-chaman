@@ -2955,5 +2955,136 @@
   "material": "Plata 925",
   "texto": "Un retrato en plata: partí de una foto de Vicky Barbarosa con su tabla para hacerle su propio dije surfer.",
   "fecha": "2018-03-27"
+ },
+ {
+  "id": 213,
+  "nombre": "Dije wakeboard con bellota",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/dije-wakeboard-con-bellota/1",
+   "img/dije-wakeboard-con-bellota/2"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Una tabla de wakeboard con una bellota en relieve, hecha para Agustina Di Benedetto, que se identifica con las ardillas. La cajita también tiene forma de bellota y está impresa en 3D.",
+  "fecha": "2018-08-23"
+ },
+ {
+  "id": 214,
+  "nombre": "Dije ecografía 3D",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/dije-ecografia-3d/1",
+   "img/dije-ecografia-3d/2",
+   "img/dije-ecografia-3d/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "La ecografía 3D de un bebé en el vientre, llevada a la plata 925.",
+  "fecha": "2018-04-18"
+ },
+ {
+  "id": 215,
+  "nombre": "Alianzas código Morse",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/alianzas-codigo-morse/1"
+  ],
+  "estudio": true,
+  "material": "Plata",
+  "texto": "Un par de alianzas con un mensaje escrito en código Morse: puntos y rayas que solo leen los que saben.",
+  "fecha": "2018-04-23"
+ },
+ {
+  "id": 216,
+  "nombre": "Dije Equilibrio",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/dije-equilibrio/1",
+   "img/dije-equilibrio/2",
+   "img/dije-equilibrio/3",
+   "img/dije-equilibrio/4"
+  ],
+  "estudio": true,
+  "material": "Plata, cuarzo rosa y lapislázuli",
+  "texto": "Un cuarzo rosa y un lapislázuli: el corazón y la cabeza, en las dos puntas de una barra que pendula libremente. Es una balanza, y es también el eterno pendular de nuestro interior.",
+  "fecha": "2018-07-30"
+ },
+ {
+  "id": 217,
+  "nombre": "Anillo sin fin",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/anillo-sin-fin/1",
+   "img/anillo-sin-fin/2"
+  ],
+  "estudio": true,
+  "material": "Oro blanco y diamantes",
+  "texto": "Un sin fin en oro blanco con diamantes de medio punto que recorren toda la vuelta.",
+  "fecha": "2018-05-13"
+ },
+ {
+  "id": 218,
+  "nombre": "Esclavas de los chakras",
+  "tipo": "Pulseras",
+  "anio": "2018",
+  "fotos": [
+   "img/esclavas-de-los-chakras/1",
+   "img/esclavas-de-los-chakras/2",
+   "img/esclavas-de-los-chakras/3"
+  ],
+  "estudio": true,
+  "material": "Oro",
+  "texto": "Terminan en dos ojales para atar en sus extremos un hilo de color. Cada color representa un chakra, y la energía que uno desea atraer hacia sí mismo.",
+  "fecha": "2018-05-16"
+ },
+ {
+  "id": 219,
+  "nombre": "Esclava con ojales",
+  "tipo": "Pulseras",
+  "anio": "2018",
+  "fotos": [
+   "img/esclava-con-ojales/1",
+   "img/esclava-con-ojales/2"
+  ],
+  "estudio": true,
+  "material": "Oro",
+  "texto": "Una esclava de oro con un ojal en cada extremo, para atar un hilo de color y llamar a la energía que uno desea para cada día.",
+  "fecha": "2018-06-25"
+ },
+ {
+  "id": 220,
+  "nombre": "Aros trepadores",
+  "tipo": "Aros",
+  "anio": "2018",
+  "fotos": [
+   "img/aros-trepadores/1",
+   "img/aros-trepadores/2",
+   "img/aros-trepadores/3"
+  ],
+  "estudio": true,
+  "material": "Oro",
+  "texto": "Una hilera de esferas de oro que trepa siguiendo la curva de la oreja.",
+  "fecha": "2018-06-25"
+ },
+ {
+  "id": 221,
+  "nombre": "Aros corazón",
+  "tipo": "Aros",
+  "anio": "2018",
+  "fotos": [
+   "img/aros-corazon/1",
+   "img/aros-corazon/2",
+   "img/aros-corazon/3"
+  ],
+  "estudio": true,
+  "material": "Oro amarillo y oro blanco",
+  "texto": "Un corazón en dos oros: mitad amarillo, mitad blanco.",
+  "fecha": "2018-06-25"
  }
 ]
