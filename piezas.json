@@ -3308,5 +3308,214 @@
   "material": "Plata y ébano",
   "texto": "La misma idea en dos medidas: la de él, bien gruesa; la de ella, superfina.",
   "fecha": "2018-04-18"
+ },
+ {
+  "id": 237,
+  "nombre": "Tetra",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-tetra/1",
+   "img/elementales-tetra/2",
+   "img/elementales-tetra/3",
+   "img/elementales-tetra/4",
+   "img/elementales-tetra/5",
+   "img/elementales-tetra/6"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Tetraedro de plata, parte de la colección Elementales. Viene en tres tamaños: 15, 20 y 25 mm. Está pensado como dije, pero es un amuleto: cada uno lo usa como más le guste.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 238,
+  "nombre": "Aros Tetra",
+  "tipo": "Aros",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-aros-tetra/1",
+   "img/elementales-aros-tetra/2"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Aros de plata 925 pulidos a espejo, parte de la colección Elementales.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 239,
+  "nombre": "Anillo Tetra",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-anillo-tetra/1",
+   "img/elementales-anillo-tetra/2",
+   "img/elementales-anillo-tetra/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Anillo de plata 925 con un tetraedro apoyado sobre el aro, parte de la colección Elementales.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 240,
+  "nombre": "Hexa",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-hexa/1",
+   "img/elementales-hexa/2",
+   "img/elementales-hexa/3",
+   "img/elementales-hexa/4",
+   "img/elementales-hexa/5",
+   "img/elementales-hexa/6"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Hexaedro de plata, el cubo, parte de la colección Elementales. Viene en tres tamaños: 15, 20 y 25 mm. Está pensado como dije, pero es un amuleto: cada uno lo usa como más le guste.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 241,
+  "nombre": "Octa",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-octa/1",
+   "img/elementales-octa/2",
+   "img/elementales-octa/3",
+   "img/elementales-octa/4",
+   "img/elementales-octa/5",
+   "img/elementales-octa/6"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Octaedro de plata, parte de la colección Elementales. Viene en tres tamaños: 15, 20 y 25 mm. Está pensado como dije, pero es un amuleto: cada uno lo usa como más le guste.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 242,
+  "nombre": "Aros Octa",
+  "tipo": "Aros",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-aros-octa/1",
+   "img/elementales-aros-octa/2",
+   "img/elementales-aros-octa/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Aros de plata 925 pulidos a espejo, parte de la colección Elementales. Dos octaedros chiquitos, macizos, que juegan con la luz en cada cara.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 243,
+  "nombre": "Anillo Octa",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-anillo-octa/1",
+   "img/elementales-anillo-octa/2",
+   "img/elementales-anillo-octa/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Anillo de plata 925 con un octaedro apoyado sobre el aro, parte de la colección Elementales.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 244,
+  "nombre": "Dode",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-dode/1",
+   "img/elementales-dode/2",
+   "img/elementales-dode/3",
+   "img/elementales-dode/4",
+   "img/elementales-dode/5",
+   "img/elementales-dode/6"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Dodecaedro de plata, parte de la colección Elementales. Viene en tres tamaños: 15, 20 y 25 mm. Está pensado como dije, pero es un amuleto: cada uno lo usa como más le guste.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 245,
+  "nombre": "Aros Dode",
+  "tipo": "Aros",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-aros-dode/1",
+   "img/elementales-aros-dode/2",
+   "img/elementales-aros-dode/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Aros colgantes de plata 925 pulidos a espejo, parte de la colección Elementales. Dos dodecaedros chiquitos, de doce caras, que se mueven y juegan con la luz.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 246,
+  "nombre": "Anillo Dode",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-anillo-dode/1",
+   "img/elementales-anillo-dode/2",
+   "img/elementales-anillo-dode/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Anillo de plata 925 con un dodecaedro apoyado sobre el aro, parte de la colección Elementales.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 247,
+  "nombre": "Ico",
+  "tipo": "Dijes",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-ico/1",
+   "img/elementales-ico/2",
+   "img/elementales-ico/3",
+   "img/elementales-ico/4",
+   "img/elementales-ico/5",
+   "img/elementales-ico/6"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Icosaedro de plata, parte de la colección Elementales. Viene en tres tamaños: 15, 20 y 25 mm. Está pensado como dije, pero es un amuleto: cada uno lo usa como más le guste.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 248,
+  "nombre": "Aros Ico",
+  "tipo": "Aros",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-aros-ico/1",
+   "img/elementales-aros-ico/2",
+   "img/elementales-aros-ico/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Aros colgantes de plata 925 pulidos a espejo, parte de la colección Elementales. Dos icosaedros chiquitos, de veinte caras, que cuelgan de un gancho largo.",
+  "fecha": "2018-12-05"
+ },
+ {
+  "id": 249,
+  "nombre": "Anillo Ico",
+  "tipo": "Anillos",
+  "anio": "2018",
+  "fotos": [
+   "img/elementales-anillo-ico/1",
+   "img/elementales-anillo-ico/2",
+   "img/elementales-anillo-ico/3"
+  ],
+  "estudio": true,
+  "material": "Plata 925",
+  "texto": "Anillo de plata 925 con un icosaedro apoyado sobre el aro, parte de la colección Elementales.",
+  "fecha": "2018-12-05"
  }
 ]
